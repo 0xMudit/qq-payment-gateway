@@ -1,10 +1,10 @@
 <div align="center">
 
-<h1>QQ Payment Gateway</h1>
+<h1>QQ Payment Gateway · Sandbox payments API</h1>
 
-**Payment infrastructure as software — one API to accept cards and bank payments, run subscriptions and invoices, fight fraud, handle disputes, and pay out sellers.**
+**Create sandbox payments, retry requests with idempotency keys and follow the resulting double-entry ledger and signed webhooks.**
 
-Merchants integrate a single, idempotent API and get the hard parts of payments handled for them: retries, reconciliation, PCI scope, dispute deadlines, and split-payment rounding. The gateway is built on an append-only double-entry ledger and is specified feature-by-feature in [`issues/`](issues/README.md) before it is built.
+[Payment service](src/payments/service.ts) · [API tests](tests/api/payments.test.ts) · [OpenAPI](openapi.json)
 
 <p>
 <a href="https://github.com/0xMudit/qq-payment-gateway/actions/workflows/ci.yml"><img src="https://github.com/0xMudit/qq-payment-gateway/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
